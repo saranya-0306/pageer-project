@@ -1,0 +1,7 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<h2>NGO Dashboard</h2>
+
+{% for d in data %}
+<p>{{d.category}} - {{d.quantity}}</p>
+{% endfor %}

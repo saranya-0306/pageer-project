@@ -1,0 +1,6 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<form method="post">{% csrf_token %}
+{{form.as_p}}
+<button>Create</button>
+</form>

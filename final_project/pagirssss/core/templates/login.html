@@ -1,0 +1,7 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<form method="post">{% csrf_token %}
+<input name="email" placeholder="Email">
+<input name="password" type="password">
+<button>Login</button>
+</form>
